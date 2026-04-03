@@ -144,10 +144,10 @@ To make this platform "State-of-the-Art," the following can be integrated:
 ---
 
 ## 7. Conclusion
+
 The WLWJ project successfully demonstrates how a single misconfiguration (SMB Guest Access) can lead to a total network compromise. It highlights the importance of the **Principle of Least Privilege** and the necessity of monitoring shell configuration files for unauthorized changes.
+
 ---
-
-
----                      
+                    
                                                          
 
