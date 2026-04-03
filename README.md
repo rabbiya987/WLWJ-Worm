@@ -1,8 +1,6 @@
 
 ---
 
-**Author:** Rabia And Wasay
-
 **Project Name:** WLWJ (Worm-Like Weaponized Junction)  
 
 **Domain:** Cybersecurity / Network Exploitation  
